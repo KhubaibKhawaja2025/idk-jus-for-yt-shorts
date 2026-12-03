@@ -60,7 +60,7 @@ curl -sI "<URL>" | head -3            # wait until it returns 200 with the right
 Zapier YouTube **Upload Video** (`execute_zapier_write_action`, action `upload_video`, tool `youtube_upload_video`):
 `title` (ends with ` #shorts`, has the hook), `description` (the comment ask first, then a 2–3 sentence summary of the facts, then `#biology #science #humanbody` + one topic tag), `video` = the raw URL, `privacy_status: public`, `category_id: "27"`, `tags` (6–8), `default_language: en`, `default_audio_language: en`.
 Then verify with `videos?part=status,processingDetails&id=<id>` (`uploadStatus` uploaded/processed), and run `tools/clear_drop.sh`. Branch deletes are blocked here, so never create other branches.
-**Do not post any comments** on the video unless the scheduled task's prompt says to.
+Post **one** channel comment repeating the comment ask (the scheduled task prompt gives the exact call). Never reply to viewers.
 
 ## 7. Log and report
 Add a row to `log/posted.md`, commit and push to `main`. Send the owner one short message: the Short's link, the topic, and one line on why it was picked.
