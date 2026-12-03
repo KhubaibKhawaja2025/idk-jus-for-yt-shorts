@@ -54,11 +54,12 @@ Look at `review.jpg` before posting.
 
 ## 6. Post
 ```bash
-tools/drop.sh work/SLUG/SLUG.mp4 drop-$(date +%F)   # prints a public raw URL
+tools/drop.sh work/SLUG/SLUG.mp4   # prints a public raw URL (branch drop-test, force-pushed)
+curl -sI "<URL>" | head -3            # wait until it returns 200 with the right content-length
 ```
 Zapier YouTube **Upload Video** (`execute_zapier_write_action`, action `upload_video`, tool `youtube_upload_video`):
 `title` (ends with ` #shorts`, has the hook), `description` (the comment ask first, then a 2–3 sentence summary of the facts, then `#biology #science #humanbody` + one topic tag), `video` = the raw URL, `privacy_status: public`, `category_id: "27"`, `tags` (6–8), `default_language: en`, `default_audio_language: en`.
-Then verify with `videos?part=status,processingDetails&id=<id>`, and delete the drop branch: `git push origin --delete drop-YYYY-MM-DD`.
+Then verify with `videos?part=status,processingDetails&id=<id>` (`uploadStatus` uploaded/processed), and run `tools/clear_drop.sh`. Branch deletes are blocked here, so never create other branches.
 **Do not post any comments** on the video (owner's instruction).
 
 ## 7. Log and report
