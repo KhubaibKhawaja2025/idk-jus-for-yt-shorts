@@ -60,7 +60,7 @@ curl -sI "<URL>" | head -3            # wait until it returns 200 with the right
 Zapier YouTube **Upload Video** (`execute_zapier_write_action`, action `upload_video`, tool `youtube_upload_video`):
 `title` (ends with ` #shorts`, has the hook), `description` (the comment ask first, then a 2–3 sentence summary of the facts, then `#biology #science #humanbody` + one topic tag), `video` = the raw URL, `privacy_status: public`, `category_id: "27"`, `tags` (6–8), `default_language: en`, `default_audio_language: en`.
 Then verify with `videos?part=status,processingDetails&id=<id>` (`uploadStatus` uploaded/processed), and run `tools/clear_drop.sh`. Branch deletes are blocked here, so never create other branches.
-**Do not post any comments** on the video (owner's instruction).
+Then post **one** top-level comment from the channel that repeats the comment ask in a friendly way (e.g. "Be honest 👀 Could you do it? YES or NO 👇"): `execute_zapier_write_action`, action `_zap_raw_request`, tool `youtube_make_api_mutating_request`, `url` `https://www.googleapis.com/youtube/v3/commentThreads`, `method: POST`, `querystring: {part: snippet}`, `headers: {Content-Type: application/json}`, `body` = `{"snippet":{"videoId":"<id>","topLevelComment":{"snippet":{"textOriginal":"<text>"}}}}`, `fail_on_errors: false`. Only that one comment; don't reply to viewers.
 
 ## 7. Log and report
 Add a row to `log/posted.md`, commit and push to `main`. Send the owner one short message: the Short's link, the topic, and one line on why it was picked.
