@@ -9,4 +9,4 @@ git -c user.name="Claude" -c user.email="noreply@anthropic.com" commit -qm "Temp
 
 Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>"
 git push -qf "$URL" drop-test:drop-test
-echo "https://raw.githubusercontent.com/KhubaibKhawaja2025/idk-jus-for-yt-shorts/drop-test/video.mp4?v=$(date +%s)"
+echo "https://raw.githubusercontent.com/KhubaibKhawaja2025/idk-jus-for-yt-shorts/drop-test/video.mp4"
