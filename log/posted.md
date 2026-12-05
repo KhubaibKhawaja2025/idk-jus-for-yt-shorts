@@ -4,12 +4,13 @@ Stats as of the date in brackets. Comments include any posted by the channel its
 
 | Date | Topic | Format | Video id | Length | Stats |
 |---|---|---|---|---|---|
-| 2026-11-19 | What happens when you get a cut (clotting) | explainer | QHtvq9SXbLk | 35 s | 1,178 views, 15 likes, 0 comments (12-04) |
-| 2026-11-20 | Hold your breath (CO2, not O2) | challenge + timer, comment your time | PMQJkVjymsw | 40 s | 756 views, 9 likes, 4 comments (12-04) |
-| 2026-11-21 | Why your knuckles pop | everyday habit + myth | WywEaluof9k | 36 s | 1,149 views, 8 likes, 0 comments (12-04) |
-| 2026-11-23 | Try not to yawn | challenge, YES/NO | ewhhGiaxoVI | 33.5 s | 1,325 views, 19 likes, 8 comments, 2 subs (12-04) |
-| 2026-11-26 | Try not to blink | challenge + timer, comment your time | ulVb2z6pPBA | 38 s | 1,289 views, 19 likes, 12 comments (12-04) |
-| 2026-11-27 | Can you roll your tongue? | challenge + myth, YES/NO | v7ACa7dbpBA | 45 s | 787 views, 9 likes, 3 comments (12-04) |
-| 2026-11-28 | Pinch your nose and try to hum | challenge, YES/NO | 2X9eOJlWXYE | 37 s | 1,429 views, 20 likes, 5 comments (12-04) |
-| 2026-12-03 | Try to tickle yourself (cerebellum cancels it) | challenge, YES/NO | cv0BFyTUrOI | 34 s | 757 views, 5 likes, 3 comments (12-04) |
-| 2026-12-04 | Fold your middle finger, lift your ring finger (shared tendons, juncturae tendinum) | challenge, YES/NO | FCDvVui3qh4 | 35 s | (new) |
+| 2026-11-19 | What happens when you get a cut (clotting) | explainer | QHtvq9SXbLk | 35 s | 1,178 views, 15 likes, 0 comments (12-05) |
+| 2026-11-20 | Hold your breath (CO2, not O2) | challenge + timer, comment your time | PMQJkVjymsw | 40 s | 756 views, 9 likes, 4 comments (12-05) |
+| 2026-11-21 | Why your knuckles pop | everyday habit + myth | WywEaluof9k | 36 s | 1,149 views, 8 likes, 0 comments (12-05) |
+| 2026-11-23 | Try not to yawn | challenge, YES/NO | ewhhGiaxoVI | 33.5 s | 1,325 views, 19 likes, 8 comments, 2 subs (12-05) |
+| 2026-11-26 | Try not to blink | challenge + timer, comment your time | ulVb2z6pPBA | 38 s | 1,289 views, 19 likes, 12 comments (12-05) |
+| 2026-11-27 | Can you roll your tongue? | challenge + myth, YES/NO | v7ACa7dbpBA | 45 s | 787 views, 9 likes, 3 comments (12-05) |
+| 2026-11-28 | Pinch your nose and try to hum | challenge, YES/NO | 2X9eOJlWXYE | 37 s | 1,429 views, 20 likes, 5 comments (12-05) |
+| 2026-12-03 | Try to tickle yourself (cerebellum cancels it) | challenge, YES/NO | cv0BFyTUrOI | 34 s | 1,186 views, 8 likes, 3 comments (12-05) |
+| 2026-12-04 | Fold your middle finger, lift your ring finger (shared tendons, juncturae tendinum) | challenge, YES/NO | FCDvVui3qh4 | 35 s | 1,060 views, 5 likes, 1 comment (12-05) |
+| 2026-12-05 | Can you wiggle your ears? (auricular muscles, lost swivel ~25 Myr ago, still fire when straining to hear) | challenge, YES/NO | FoDxL0SeFro | 35 s | (new) |
