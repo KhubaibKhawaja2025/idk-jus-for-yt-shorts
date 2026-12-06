@@ -12,5 +12,6 @@ Stats as of the date in brackets. Comments include any posted by the channel its
 | 2026-11-27 | Can you roll your tongue? | challenge + myth, YES/NO | v7ACa7dbpBA | 45 s | 787 views, 9 likes, 3 comments (12-05) |
 | 2026-11-28 | Pinch your nose and try to hum | challenge, YES/NO | 2X9eOJlWXYE | 37 s | 1,429 views, 20 likes, 5 comments (12-05) |
 | 2026-12-03 | Try to tickle yourself (cerebellum cancels it) | challenge, YES/NO | cv0BFyTUrOI | 34 s | 1,186 views, 8 likes, 3 comments (12-05) |
-| 2026-12-04 | Fold your middle finger, lift your ring finger (shared tendons, juncturae tendinum) | challenge, YES/NO | FCDvVui3qh4 | 35 s | 1,060 views, 5 likes, 1 comment (12-05) |
-| 2026-12-05 | Can you wiggle your ears? (auricular muscles, lost swivel ~25 Myr ago, still fire when straining to hear) | challenge, YES/NO | FoDxL0SeFro | 35 s | (new) |
+| 2026-12-04 | Fold your middle finger, lift your ring finger (shared tendons, juncturae tendinum) | challenge, YES/NO | FCDvVui3qh4 | 35 s | 1,273 views, 7 likes, 2 comments (12-06) |
+| 2026-12-05 | Can you wiggle your ears? (auricular muscles, lost swivel ~25 Myr ago, still fire when straining to hear) | challenge, YES/NO | FoDxL0SeFro | 35 s | 1,189 views, 12 likes, 7 comments (12-06) |
+| 2026-12-06 | Circle your right foot clockwise, draw a 6 (same-side limbs prefer same direction; opposite takes attention, snaps back at speed; left foot easier) | challenge, YES/NO | tbwr6zCVN_k | 38 s | (new) |
