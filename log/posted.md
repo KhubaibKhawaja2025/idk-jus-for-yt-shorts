@@ -25,3 +25,5 @@ Stats as of the date in brackets. Comments include any posted by the channel its
 | 2026-12-14 | Pat your head, rub your belly, now switch (bimanual coupling: brain halves' motor areas leak plans across the corpus callosum; Franz 1996 split-brain patients drew two shapes at once with far less pull; swapping roles is harder; drummers have thicker callosal fibres, Bochum 2019) | challenge, YES/NO | hP-qucEqyyc | 37 s | 1,171 views, 11 likes, 2 comments (12-15) |
 
 2026-12-15: "Squeeze your eyes shut: hear a rumble?" (tensor tympani) was made (styles/20-ear-rumble.js) but NOT posted: the Zapier YouTube connection now points to the channel "Freakay" (UCM7w0JF_1y18FWBRqamxBKg), not Inside your body. The accidental upload there (ZITK7aEUkGs) was set to private. Topic is still unused.
+
+2026-12-16: nothing made or posted. The Zapier connector needed reconnecting, so this run had no YouTube access (stats, upload, comment). The ear-rumble topic and styles/20-ear-rumble.js are still ready to use.
